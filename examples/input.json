@@ -1,0 +1,16 @@
+{
+  "contract": {
+    "count": {
+      "type": "integer",
+      "required": true,
+      "enum": [
+        1,
+        2
+      ]
+    }
+  },
+  "arguments": {
+    "count": true,
+    "extra": 1
+  }
+}

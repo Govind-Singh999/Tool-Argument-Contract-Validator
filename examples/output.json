@@ -1,0 +1,13 @@
+{
+  "valid": false,
+  "errors": [
+    {
+      "field": "count",
+      "reason": "wrong-type"
+    },
+    {
+      "field": "extra",
+      "reason": "unknown"
+    }
+  ]
+}
